@@ -1,1 +1,2 @@
-Welcome to the osirix wiki!
+Welcome to the OsiriX source code wiki!
+
