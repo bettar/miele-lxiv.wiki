@@ -1,2 +1,2 @@
-Welcome to the OsiriX source code wiki!
+Welcome to the Osiri-LXIV source code wiki!
 
