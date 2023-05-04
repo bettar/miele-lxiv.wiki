@@ -1,0 +1,1 @@
+I invite any user of the app to define the structure and maintain the contents of a User Manual here.
